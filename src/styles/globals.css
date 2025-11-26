@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+:root.dark {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-brand: #6366f1;
+  --shadow-card: 0 18px 60px rgba(15, 23, 42, 0.12);
+}
+
+@layer base {
+  * {
+    @apply border-transparent;
+  }
+
+  body {
+    @apply min-h-screen bg-slate-50 text-slate-900 antialiased transition-colors dark:bg-slate-950 dark:text-slate-100;
+    font-family: var(--font-sans);
+    background-image: radial-gradient(circle at 20% 20%, rgba(99, 102, 241, 0.08), transparent 32%),
+      radial-gradient(circle at 80% 0%, rgba(14, 165, 233, 0.09), transparent 28%),
+      linear-gradient(180deg, rgba(15, 23, 42, 0.02), rgba(15, 23, 42, 0));
+  }
+
+  .dark body {
+    background-image: radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.14), transparent 30%),
+      radial-gradient(circle at 75% 0%, rgba(14, 165, 233, 0.12), transparent 32%),
+      linear-gradient(180deg, rgba(8, 47, 73, 0.35), rgba(2, 6, 23, 0.4));
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
