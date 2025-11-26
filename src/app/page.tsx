@@ -53,7 +53,7 @@ export default function HomePage() {
         </ul>
       </div>
 
-      <Card id="form" className="backdrop-blur">
+      <Card key="form" className="backdrop-blur">
         <div className="flex flex-col gap-4">
           <div className="space-y-1">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
