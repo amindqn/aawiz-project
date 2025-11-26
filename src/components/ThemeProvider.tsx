@@ -12,11 +12,13 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
     <NextThemesProvider
       attribute="class"
       defaultTheme="system"
+      storageKey="aawiz-theme"
       enableSystem
+      enableColorScheme
       disableTransitionOnChange
+      themes={["light", "dark"]}
     >
       {children}
     </NextThemesProvider>
   );
 }
-
