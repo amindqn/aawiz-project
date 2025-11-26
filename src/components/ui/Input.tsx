@@ -30,16 +30,14 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
           aria-invalid={Boolean(error)}
           aria-describedby={error ? `${controlId}-error` : undefined}
           className={clsx(
-            "w-full rounded-xl border bg-white px-4 py-3 text-sm text-slate-900 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-50 dark:placeholder:text-slate-500",
-            error
-              ? "border-red-500 focus-visible:ring-red-400"
-              : "border-slate-200 focus-visible:border-indigo-200",
+            "w-full rounded-xl border border-input bg-card px-4 py-3 text-sm text-foreground shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:placeholder:text-muted-foreground",
+            error ? "border-destructive focus-visible:ring-destructive/70" : "focus-visible:border-indigo-200",
             className,
           )}
           {...props}
         />
         {error ? (
-          <p id={`${controlId}-error`} className="text-xs font-medium text-red-500">
+          <p id={`${controlId}-error`} className="text-xs font-medium text-destructive">
             {error}
           </p>
         ) : null}
@@ -49,4 +47,3 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
 );
 
 Input.displayName = "Input";
-

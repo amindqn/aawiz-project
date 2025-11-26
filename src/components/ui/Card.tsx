@@ -9,7 +9,7 @@ export function Card({ children, className }: CardProps) {
   return (
     <div
       className={clsx(
-        "rounded-2xl border border-slate-200/80 bg-white p-6 shadow-lg shadow-slate-900/5 transition hover:-translate-y-0.5 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900/70 dark:shadow-black/30",
+        "rounded-2xl border border-border bg-card p-6 text-card-foreground shadow-lg shadow-slate-900/5 transition hover:-translate-y-0.5 hover:shadow-xl dark:shadow-black/30",
         className,
       )}
     >
@@ -17,4 +17,3 @@ export function Card({ children, className }: CardProps) {
     </div>
   );
 }
-

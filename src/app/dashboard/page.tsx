@@ -15,13 +15,13 @@ export default async function DashboardPage() {
   return (
     <section className="space-y-6">
       <div className="space-y-2">
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
           Product feed
         </p>
-        <h1 className="font-display text-3xl sm:text-4xl">Dashboard</h1>
-        <p className="max-w-2xl text-slate-600 dark:text-slate-300">
+        <h1 className="font-display text-3xl text-foreground sm:text-4xl">Dashboard</h1>
+        <p className="max-w-2xl text-muted-foreground">
           Data from dummyjson.com/products, cached with Next.js{" "}
-          <code className="rounded bg-slate-100 px-1 dark:bg-slate-800">revalidate</code>{" "}
+          <code className="rounded bg-slate-100 px-1 dark:bg-slate-800 dark:text-gray-50">revalidate</code>{" "}
           hints for predictable performance.
         </p>
       </div>
@@ -46,17 +46,17 @@ export default async function DashboardPage() {
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-lg font-semibold leading-tight">{product.title}</h3>
-                  <p className="text-sm text-slate-600 dark:text-slate-300">
+                  <p className="text-sm text-muted-foreground">
                     {product.description}
                   </p>
                 </div>
               </div>
 
               <div className="flex items-center justify-between text-sm">
-                <span className="rounded-full bg-indigo-50 px-3 py-1 font-semibold text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-200">
+                <span className="rounded-full bg-primary/10 px-3 py-1 font-semibold text-primary">
                   ${product.price.toFixed(2)}
                 </span>
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                <span className="rounded-full bg-muted px-3 py-1 text-xs font-semibold uppercase tracking-wide text-foreground">
                   {product.category}
                 </span>
               </div>

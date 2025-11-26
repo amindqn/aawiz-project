@@ -36,7 +36,7 @@ export function FormContainer() {
   };
 
   return (
-    <form className="flex flex-col gap-4" onSubmit={handleSubmit(onSubmit)} noValidate>
+    <form className="flex flex-col gap-4 text-foreground" onSubmit={handleSubmit(onSubmit)} noValidate>
       <Input
         label="Name"
         placeholder="Leslie Alexander"
@@ -68,7 +68,7 @@ export function FormContainer() {
         {message ? (
           <p
             role="status"
-            className="rounded-lg bg-emerald-50 px-3 py-2 text-sm font-medium text-emerald-700 shadow-sm dark:bg-emerald-500/15 dark:text-emerald-200"
+            className="rounded-lg bg-emerald-50 px-3 py-2 text-sm font-medium text-emerald-700 shadow-sm dark:bg-emerald-500/20 dark:text-emerald-100"
           >
             {message}
           </p>

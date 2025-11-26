@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@layer base {
+/* @layer base {
   :root {
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
@@ -68,5 +68,5 @@
       radial-gradient(circle at 75% 0%, rgba(14, 165, 233, 0.14), transparent 32%),
       linear-gradient(180deg, rgba(8, 47, 73, 0.35), rgba(2, 6, 23, 0.4));
   }
-}
+} */
 

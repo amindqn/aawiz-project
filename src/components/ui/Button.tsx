@@ -13,9 +13,9 @@ type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-indigo-600 text-white shadow-md shadow-indigo-600/30 hover:bg-indigo-500 focus-visible:ring-indigo-500 disabled:bg-indigo-400",
+    "bg-indigo-600 text-white shadow-md shadow-indigo-600/30 hover:bg-indigo-500 focus-visible:ring-indigo-500 disabled:bg-indigo-400 dark:bg-indigo-500 dark:text-white dark:shadow-indigo-500/30 dark:hover:bg-indigo-400 dark:disabled:bg-indigo-400/80",
   outline:
-    "border border-slate-300 text-slate-900 hover:border-indigo-300 hover:text-indigo-700 dark:border-slate-700 dark:text-slate-100 dark:hover:border-indigo-400 dark:hover:text-indigo-200",
+    "border border-border text-foreground hover:border-indigo-300 hover:text-indigo-700 dark:hover:border-indigo-400 dark:hover:text-indigo-200 dark:bg-transparent",
 };
 
 const baseStyles =

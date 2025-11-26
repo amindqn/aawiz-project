@@ -56,7 +56,7 @@ export function ThemeToggle() {
           className="relative inline-flex h-5 w-10 items-center rounded-full bg-slate-200 transition dark:bg-slate-700"
         >
           <span
-            className={`absolute left-0.5 h-4 w-4 rounded-full bg-white shadow transition-transform ${
+            className={`absolute left-0.5 h-4 w-4 rounded-full bg-white shadow transition-all duration-300 ${
               isDark ? "translate-x-5" : ""
             }`}
           />
